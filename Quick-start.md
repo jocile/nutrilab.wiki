@@ -43,6 +43,8 @@ print(f"hello, {name} your age is {age} and your weight is {peso} kg. Is you dev
 $ python3 index.py
 
 ```
-
-[To learn more read thinking like a computer scientist with python](https://openbookproject.net/thinkcs/python/english3e/index.html)\
-[Python Bibliotheca](http://www.openbookproject.net/pybiblio/)
+## References
+To learn more read:
+- [Getting started guide](https://www.python.org/about/gettingstarted/)
+- [Thinking like a computer scientist with python](https://openbookproject.net/thinkcs/python/english3e/index.html)
+- [Python Bibliotheca](http://www.openbookproject.net/pybiblio/)
