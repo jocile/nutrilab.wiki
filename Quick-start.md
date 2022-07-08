@@ -6,55 +6,25 @@ Before starting :checkered_flag:, you need to have [Python](https://code.visuals
 
 ## :checkered_flag: Starting
 
-```bash
-# Clone this project
-$ git clone https://github.com/jocile/nutrilab
+1. Clone this project\
+`git clone https://github.com/jocile/nutrilab`
+1. Access\
+`cd nutrilab/backend`
+1. Create a python virtual environment\
+`python3 manage.py -m venv venv`
+1. In Linux terminal run the project virtual environment\
+`source venv/bin/activate`
 
-# Access
-$ cd nutrilab/backend
+### For Windows:
+* In Windows prompt run the project virtual environment\
+`venv\Scripts\Activate.bat`
+* If there are security issues on windows use\
+`Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`
 
-# Create a python virtual environment
-$ python3 manage.py -m venv venv
+## install the software libraries
+`pip install django`\
+`pip install pillow`
 
-# In Linux terminal run the project virtual environment
-$ source venv/bin/activate
+## Starting the django project
+`django-admin startproject nutri_lab .`
 
-# In Windows prompt run the project virtual environment
-$ venv\Scripts\Activate.bat
-
-```
-
-## Getting started in python language
-
-create an index.py file to test the following commands:
-```python
-
-# this is a comment
-name = input('Digite your name: ')
-age = input('Digite your age: ')
-weight = 70.85
-is_developer = True
-
-# output command
-print(type(name))
-print(
-    f"hello, {name} your age is {age} and your weight is {weight} kg. Is you developer? ")
-
-# conditional expression
-if is_developer:
-    print('Yes')
-else:
-    print('No')
-```
-
-```bash
-# Run the python program and and enter the name and age
-$ python3 index.py
-
-```
-## References
-To learn more read:
-- [Getting started guide](https://www.python.org/about/gettingstarted/)
-- [Thinking like a computer scientist with python](https://openbookproject.net/thinkcs/python/english3e/index.html)
-- [Python Bibliotheca](http://www.openbookproject.net/pybiblio/)
-- [Programing examples](https://www.geeksforgeeks.org/python-programming-examples/)
