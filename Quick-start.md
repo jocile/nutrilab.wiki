@@ -33,9 +33,9 @@ Before starting :checkered_flag:, you need to have [Python](https://code.visuals
 * the server will start on link <http://127.0.0.1:8000/>
 * type CTRL+C to stop the server
 
-View the commit: Changing the configuration file https://github.com/jocile/nutrilab/commit/126d46b97a4ed4a90724be9f3935f0e3732e2b41
+View the commit: Changing the configuration file [126d46b](https://github.com/jocile/nutrilab/commit/126d46b97a4ed4a90724be9f3935f0e3732e2b41)
 
 ### starting the authentication application
 `python3 manage.py startapp autenticacao`
 
-And create a login URL: https://github.com/jocile/nutrilab/commit/62251236eb0abdda7e7395ba823d8a60f79001c5
+View the commit: Create a login URL: [6225123](https://github.com/jocile/nutrilab/commit/62251236eb0abdda7e7395ba823d8a60f79001c5)
