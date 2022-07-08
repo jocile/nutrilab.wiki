@@ -21,10 +21,21 @@ Before starting :checkered_flag:, you need to have [Python](https://code.visuals
 * If there are security issues on windows use\
 `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`
 
-## install the software libraries
+### install the software libraries
 `pip install django`\
 `pip install pillow`
 
-## Starting the django project
+### Starting the django project
 `django-admin startproject nutri_lab .`
 
+### Starting the server
+`python3 manage.py runserver`
+* the server will start on link <http://127.0.0.1:8000/>
+* type CTRL+C to stop the server
+
+View the commit: Changing the configuration file https://github.com/jocile/nutrilab/commit/126d46b97a4ed4a90724be9f3935f0e3732e2b41
+
+### starting the authentication application
+`python3 manage.py startapp autenticacao`
+
+And create a login URL: https://github.com/jocile/nutrilab/commit/62251236eb0abdda7e7395ba823d8a60f79001c5
